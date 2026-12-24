@@ -13,6 +13,8 @@
   <br>
 2. Coalescence
   <br>
+3. Vertical Exit
+  <br>
 </details>
 
 <details>
